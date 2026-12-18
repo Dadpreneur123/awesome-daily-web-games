@@ -31,6 +31,7 @@ Games where the less obvious your correct answer, the better you score.
 - [Boreen](https://boreen.ie/) — Irish-made, Krillion-style daily game, with a US edition.
 - [Wonderhop](https://wonderhop.io/) — Four daily trivia games, including a rare-answer mode.
 - [Outlier by Clipsie](https://clipsie.app/play/) — Seven-prompt rare-answer game (not the same as the OUTLIER word game).
+- [Soulsillion](https://www.soulsillion.com/) — Krillion-style rare-answer trivia for FromSoftware fans (Elden Ring, Dark Souls, Bloodborne, Sekiro); seven prompts, 30 seconds each. Free archive and unlimited mode, no account.
 
 ### Guess-the-crowd (the opposite)
 
