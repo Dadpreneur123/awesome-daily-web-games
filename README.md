@@ -62,6 +62,7 @@ Games where the less obvious your correct answer, the better you score.
 ## Logic puzzles
 
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
+- [3Pick2](https://3pick2.com) — Daily "pick 2, drop 1" dilemma: choose two of three options, each hiding a catch, then read a sarcastic roast and a plot twist. Free, no account; friends can try to guess your picks from a shareable link.
 
 ## Directories and guides
 
