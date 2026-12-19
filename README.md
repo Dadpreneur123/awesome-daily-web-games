@@ -59,6 +59,8 @@ Games where the less obvious your correct answer, the better you score.
 - [Perceptle](https://perceptle.com/) — Five quick tests of perceptual instinct, two minutes a day.
 - [Extraplot](https://guessdash.com/extraplot) — Five real charts cut off partway; draw what happened next.
 
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Five daily head-to-head matchups guessing whether matcha, gyokuro, hojicha, Japanese bottled tea, or coffee has more caffeine (MAFF/USDA data). Free, no account needed, no kanji required.
+
 ## Logic puzzles
 
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
