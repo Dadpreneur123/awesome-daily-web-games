@@ -58,6 +58,7 @@ Games where the less obvious your correct answer, the better you score.
 - [Magnitudle](https://magnitudle.com/) — Size It Up, Weigh It Up and other estimation games. Free archive and a weekly Survival mode. (The official site says there is no official app yet.)
 - [Perceptle](https://perceptle.com/) — Five quick tests of perceptual instinct, two minutes a day.
 - [Extraplot](https://guessdash.com/extraplot) — Five real charts cut off partway; draw what happened next.
+- [Morse Relay](https://www.blackravenai.com/apps/circuit-quest/morse/relay/) — Decode three two-letter Morse signals a day. In the last round, listen for the one long pause to tell the letters apart.
 
 ## Logic puzzles
 
