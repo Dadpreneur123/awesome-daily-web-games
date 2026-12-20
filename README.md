@@ -62,6 +62,7 @@ Games where the less obvious your correct answer, the better you score.
 ## Logic puzzles
 
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
+- [Escapele](https://escapele.com/) — Open one escape-room-style lock a day by logic; the rule is shown on each panel (codes, ciphers, dials, sliding tiles and more). Free daily lock in 8 languages, no account; optional paid story episodes.
 
 ## Directories and guides
 
