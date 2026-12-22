@@ -31,6 +31,7 @@ Games where the less obvious your correct answer, the better you score.
 - [Boreen](https://boreen.ie/) — Irish-made, Krillion-style daily game, with a US edition.
 - [Wonderhop](https://wonderhop.io/) — Four daily trivia games, including a rare-answer mode.
 - [Outlier by Clipsie](https://clipsie.app/play/) — Seven-prompt rare-answer game (not the same as the OUTLIER word game).
+- [Rivallion](https://www.rivallion.com/) — Rare-answer trivia for Marvel Rivals players: seven prompts on heroes, costumes, abilities and maps, 25 seconds each. Free archive and unlimited mode.
 
 ### Guess-the-crowd (the opposite)
 
