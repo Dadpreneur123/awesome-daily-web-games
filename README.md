@@ -43,6 +43,7 @@ Games where the less obvious your correct answer, the better you score.
 
 - [OUTLIER](https://playoutlier.com/) — Build ten words from a 5×5 letter grid; rarer words score more.
 - [Wordle](https://www.nytimes.com/games/wordle/) — The original six-guess word game.
+- [TrioNine](https://trionine.day/) — Sort nine words into three connected groups of three; free daily puzzle, unlimited practice and tutorials, no account.
 
 ## History
 
