@@ -31,6 +31,7 @@ Games where the less obvious your correct answer, the better you score.
 - [Boreen](https://boreen.ie/) — Irish-made, Krillion-style daily game, with a US edition.
 - [Wonderhop](https://wonderhop.io/) — Four daily trivia games, including a rare-answer mode.
 - [Outlier by Clipsie](https://clipsie.app/play/) — Seven-prompt rare-answer game (not the same as the OUTLIER word game).
+- [Reverse Krillion](https://reversekrillion.net/) — Reverse take on the seven-prompt format: get 7 daily answers, write the rarest matching prompt in 60 seconds, and climb up to 7,000m (free in browser, no download or signup).
 
 ### Guess-the-crowd (the opposite)
 
