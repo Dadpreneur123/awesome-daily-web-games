@@ -62,6 +62,7 @@ Games where the less obvious your correct answer, the better you score.
 ## Logic puzzles
 
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
+- [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) — Sail each route once and finish at the lighthouse. Every crossing flips day and night, changing which gates are open. No account needed.
 
 ## Directories and guides
 
