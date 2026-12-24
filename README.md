@@ -26,6 +26,7 @@ Games where the less obvious your correct answer, the better you score.
 - [Anything Grid](https://anythinggrid.com/) — Fill a 3×3 grid; answers score by that month's page views, lower is better.
 - [Rarest](https://rarest.me/) — Krillion's seven-prompt format with a once-per-round double-points choice and a free unlimited mode.
 - [Quizzara](https://quizzara.com/) — Deep-sea themed alternative with preset rarity tiers and an Endless mode.
+- [Siegeillion](https://siegeillion.org/) — Rainbow Six Siege rare-answer trivia: 7 timed prompts a day where rarer valid picks breach more walls across a 14-map pixel corridor, with live crowd pick %, free archive, Squad Challenge, and unlimited mode.
 - [Rarish](https://rarish.app/) — Rare-answer game where scores are revealed the next day.
 - [Jinxed](https://jinxed.party/) — Rooms of up to 20 players; matching someone else's answer splits the points.
 - [Boreen](https://boreen.ie/) — Irish-made, Krillion-style daily game, with a US edition.
