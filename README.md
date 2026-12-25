@@ -41,6 +41,7 @@ Games where the less obvious your correct answer, the better you score.
 
 ## Word games
 
+- [Chainlet](https://chainlet.online) — Answer five daily category prompts in a chain, where each answer starts with the last letter of the previous one; rarer answers score higher. Optional one-time Unlimited mode.
 - [OUTLIER](https://playoutlier.com/) — Build ten words from a 5×5 letter grid; rarer words score more.
 - [Wordle](https://www.nytimes.com/games/wordle/) — The original six-guess word game.
 
