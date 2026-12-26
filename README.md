@@ -61,6 +61,7 @@ Games where the less obvious your correct answer, the better you score.
 
 ## Logic puzzles
 
+- [Robot Relay](https://gleeport.com/games/robot-relay/) — Queue a short program from five commands, press Run and watch the robots carry it out. One generated floor per UTC day, free, no account.
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
 
 ## Directories and guides
