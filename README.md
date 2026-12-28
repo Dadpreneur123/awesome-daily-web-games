@@ -62,6 +62,7 @@ Games where the less obvious your correct answer, the better you score.
 ## Logic puzzles
 
 - [Sumbreak](https://www.linkedin.com/games/sumbreak/) — LinkedIn's merge-the-tiles number puzzle (launched November 2026). LinkedIn's daily games reset at midnight Pacific.
+- [Paper Generals Daily Puzzles](https://papergenerals.com/puzzles) — Hand-drawn daily Chess and Xiangqi tactical puzzles with instant board play. Completely free, ad-free, open-source, no account needed.
 
 ## Directories and guides
 
