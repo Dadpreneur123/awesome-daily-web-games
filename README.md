@@ -43,6 +43,8 @@ Games where the less obvious your correct answer, the better you score.
 
 - [OUTLIER](https://playoutlier.com/) — Build ten words from a 5×5 letter grid; rarer words score more.
 - [Wordle](https://www.nytimes.com/games/wordle/) — The original six-guess word game.
+- [Rungaroo](https://www.rungaroo.com/?utm_source=dadpreneur_awesome_daily_web_games&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) — Free daily word ladder: change one letter at a time to get from a start word to a target word, and every step must be a real word; four-letter and five-letter ladders each day.
+
 
 ## History
 
