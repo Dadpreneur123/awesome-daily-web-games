@@ -47,6 +47,7 @@ Games where the less obvious your correct answer, the better you score.
 ## History
 
 - [Eraly](https://eraly.io/) — Seven moments from history a day; type the year each happened, 25 seconds each.
+- [SqueezeYear Daily](https://dlecentral.com/play/squeezeyear-daily) — Use five historical milestone cards to narrow down a mystery year. A shared daily puzzle resets at 00:00 UTC, with free practice between rounds.
 
 ## Geography
 
