@@ -52,6 +52,7 @@ Games where the less obvious your correct answer, the better you score.
 
 - [Farflung](https://farflung.game/) — Pin countries on a map; the less obvious the country, the further you travel. Has a free practice round.
 - [Reborder](https://reborder.app/) — Borders are removed; draw where two neighboring countries meet. Four borders a day.
+- [SmartestCountryGames](https://smartestcountrygames.com/daily-challenge) — Race through five shared geography and general-knowledge questions against the clock. No account needed.
 
 ## Estimation and perception
 
