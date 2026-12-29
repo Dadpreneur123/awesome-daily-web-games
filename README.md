@@ -71,6 +71,7 @@ Bigger catalogs and guides if you want more:
 - [Alldle](https://www.alldle.net/) — Thousands of daily games with new releases and charts.
 - [DLES.gg](https://dles.gg/) — Community-rated daily games.
 - [Daily Games Digest](https://dailygamesdigest.com/) — Independent reviews with rules checked against official sites, reset times and comparisons, e.g. [games like Krillion](https://dailygamesdigest.com/games-like-krillion).
+- [Games Like Krillion](https://gameslikekrillion.me/) — Playable hub of 14 rare-answer trivia games (Cosmillion, STRANDED, Jinxed, Wonderhop, Uncommon Trivia, Noillirk and more) with instant switching; free, no account needed.
 
 ## Contributing
 
