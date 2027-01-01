@@ -52,6 +52,8 @@ Games where the less obvious your correct answer, the better you score.
 
 - [Farflung](https://farflung.game/) — Pin countries on a map; the less obvious the country, the further you travel. Has a free practice round.
 - [Reborder](https://reborder.app/) — Borders are removed; draw where two neighboring countries meet. Four borders a day.
+- [Walk and Guess](https://walkandguess.com/) — Walk through 3D historic world cities across 180+ countries with live weather and cultural cards, unlocking local 3D outfits on correct guesses. Free, no account needed, 18 UI languages.
+- [Wherele](https://wherele.com/) — Five-stop World Tour audio guessing game across 100+ world languages and regional accents on an interactive world map. Free, no account needed, 18 UI languages.
 
 ## Estimation and perception
 
